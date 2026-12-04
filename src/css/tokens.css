@@ -1,0 +1,142 @@
+/* =====================================================================
+   CarniGest — Tokens de diseño
+   Paleta obligatoria: verde (principal), azul (navegación), rojo (peligro).
+   Tipografía de sistema (100 % offline): Bahnschrift para titulares y cifras,
+   Segoe UI Variable para texto, Cascadia Mono para tickets.
+   ===================================================================== */
+
+:root {
+  /* Verdes */
+  --green-900: #143d17;
+  --green-800: #1b5e20;
+  --green-700: #2e7d32;
+  --green-600: #3d8b41;
+  --green-100: #e8f5e9;
+  --green-50: #f1f8f2;
+
+  /* Azules */
+  --blue-900: #0d47a1;
+  --blue-800: #104f9e;
+  --blue-700: #1565c0;
+  --blue-600: #1976d2;
+  --blue-100: #e3f2fd;
+
+  /* Rojos */
+  --red-900: #8e0000;
+  --red-800: #a31515;
+  --red-700: #c62828;
+  --red-100: #ffebee;
+
+  /* Neutros */
+  --bg: #f5f7f6;
+  --surface: #ffffff;
+  --surface-2: #f8faf9;
+  --surface-3: #eef2f0;
+  --ink: #1f2933;
+  --ink-2: #3e4c59;
+  --muted: #52606d;
+  --muted-2: #7b8794;
+  --border: #d9e0dc;
+  --border-strong: #c3cdc7;
+  --paper: #fffdf7;
+  --paper-line: #e8e2d2;
+
+  /* Semánticos fijos (no cambian con el tema) */
+  --success: var(--green-700);
+  --success-bg: var(--green-100);
+  --danger: var(--red-700);
+  --danger-bg: var(--red-100);
+  --info: var(--blue-700);
+  --info-bg: var(--blue-100);
+  --warning: #b26a00;
+  --warning-bg: #fff4e0;
+
+  /* Tema principal (se sobreescribe con data-theme) */
+  --primary: var(--green-700);
+  --primary-strong: var(--green-800);
+  --primary-dark: var(--green-900);
+  --primary-soft: var(--green-100);
+  --primary-ink: #ffffff;
+  --nav: var(--blue-900);
+  --nav-ink: #eaf2fb;
+  --nav-hover: rgba(255, 255, 255, 0.1);
+  --nav-active: rgba(255, 255, 255, 0.16);
+  --nav-border: rgba(255, 255, 255, 0.14);
+
+  /* Tipografía */
+  --font-ui: "Segoe UI Variable Text", "Segoe UI", system-ui, -apple-system, sans-serif;
+  --font-display: "Bahnschrift", "DIN Alternate", "Segoe UI Semibold", system-ui, sans-serif;
+  --font-mono: "Cascadia Mono", "Consolas", "SFMono-Regular", ui-monospace, monospace;
+
+  --text-xs: 11px;
+  --text-sm: 13px;
+  --text-base: 14px;
+  --text-md: 16px;
+  --text-lg: 18px;
+  --text-xl: 22px;
+  --text-2xl: 28px;
+  --text-3xl: 34px;
+  --text-display: 44px;
+
+  /* Espaciado (base 4) */
+  --sp-1: 4px;
+  --sp-2: 8px;
+  --sp-3: 12px;
+  --sp-4: 16px;
+  --sp-5: 20px;
+  --sp-6: 24px;
+  --sp-8: 32px;
+  --sp-10: 40px;
+  --sp-12: 48px;
+
+  /* Radios */
+  --r-sm: 6px;
+  --r-md: 10px;
+  --r-lg: 14px;
+  --r-pill: 999px;
+
+  /* Sombras */
+  --shadow-sm: 0 1px 2px rgba(31, 41, 51, 0.06);
+  --shadow-md: 0 6px 18px rgba(31, 41, 51, 0.1);
+  --shadow-lg: 0 18px 48px rgba(31, 41, 51, 0.18);
+  --ring: 0 0 0 3px rgba(46, 125, 50, 0.28);
+
+  /* Medidas de estructura */
+  --sidebar-w: 248px;
+  --header-h: 64px;
+  --touch: 44px;
+}
+
+/* Tema azul */
+[data-theme="blue"] {
+  --primary: var(--blue-700);
+  --primary-strong: var(--blue-900);
+  --primary-dark: #082f6b;
+  --primary-soft: var(--blue-100);
+  --nav: #0a2f63;
+  --ring: 0 0 0 3px rgba(21, 101, 192, 0.28);
+}
+
+/* Tema rojo */
+[data-theme="red"] {
+  --primary: var(--red-700);
+  --primary-strong: var(--red-900);
+  --primary-dark: #6d0000;
+  --primary-soft: var(--red-100);
+  --nav: #4a1414;
+  --nav-ink: #fdeceb;
+  --ring: 0 0 0 3px rgba(198, 40, 40, 0.26);
+}
+
+/* Texto grande (RF-UI-17) */
+[data-font="large"] {
+  --text-xs: 12px;
+  --text-sm: 14px;
+  --text-base: 16px;
+  --text-md: 18px;
+  --text-lg: 20px;
+  --text-xl: 24px;
+  --text-2xl: 30px;
+  --text-3xl: 38px;
+  --text-display: 48px;
+}

@@ -1,0 +1,387 @@
+﻿/* =====================================================================
+   CarniGest — Estilos de impresión (ticket 80 mm, informes A4)
+   ===================================================================== */
+
+@page ticket {
+  size: 80mm auto;
+  margin: 3mm;
+}
+
+@page report {
+  size: A4;
+  margin: 14mm;
+}
+
+@page label {
+  size: 70mm 50mm;
+  margin: 2mm;
+}
+
+.print-label {
+  width: 66mm;
+  height: 46mm;
+  padding: 2mm;
+  border: 1px solid #000;
+  font-family: "Segoe UI", system-ui, sans-serif;
+  color: #000;
+  display: flex;
+  flex-direction: column;
+  gap: 1.4mm;
+  page: label;
+}
+
+.print-label .label-biz {
+  font-size: 8pt;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  border-bottom: 1px solid #000;
+  padding-bottom: 1mm;
+}
+
+.print-label .label-name {
+  font-size: 11pt;
+  font-weight: 700;
+  line-height: 1.1;
+}
+
+.print-label .label-price {
+  font-size: 13pt;
+  font-weight: 700;
+}
+
+.print-label .label-grid {
+  display: flex;
+  justify-content: space-between;
+  gap: 3mm;
+  font-size: 8.5pt;
+}
+
+.print-label .label-grid span {
+  display: block;
+  font-size: 7pt;
+  text-transform: uppercase;
+  color: #333;
+}
+
+.print-label .label-meta {
+  font-size: 7pt;
+  line-height: 1.25;
+  color: #111;
+}
+
+.print-label .label-barcode {
+  font-family: "Cascadia Mono", monospace;
+  font-size: 9pt;
+  letter-spacing: 0.08em;
+  margin-top: auto;
+  text-align: center;
+}
+
+/* QR de cotejo Veri*Factu */
+.ticket-qr {
+  width: 30mm;
+  margin: 6px auto 2px;
+  text-align: center;
+}
+
+.ticket-qr svg {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+.ticket-qr-legend {
+  font-size: 6.5pt;
+  line-height: 1.2;
+  margin-top: 2px;
+}
+
+.ticket-verifactu {
+  font-size: calc(var(--ticket-size, 10.5pt) - 3.5pt);
+  text-align: center;
+  margin-top: 4px;
+}
+
+.invoice-qr {
+  margin-top: 14px;
+}
+
+.invoice-qr .ticket-qr {
+  width: 35mm;
+  margin-left: 0;
+}
+
+#print-root {
+  display: none;
+}
+
+@media print {
+  body {
+    background: #fff;
+  }
+
+  #app,
+  .toasts,
+  dialog.modal {
+    display: none !important;
+  }
+
+  #print-root {
+    display: block !important;
+  }
+}
+
+/* ----------------------------- Ticket 80 mm ----------------------------- */
+
+body.printing-ticket {
+  background: #fff;
+}
+
+.print-ticket {
+  width: 72mm;
+  margin: 0 auto;
+  font-family: var(--ticket-font, "Cascadia Mono", "Consolas", monospace);
+  font-size: var(--ticket-size, 10.5pt);
+  font-weight: var(--ticket-weight, 400);
+  color: #000;
+  line-height: 1.35;
+}
+
+.print-ticket .center {
+  text-align: center;
+}
+
+.print-ticket .biz {
+  font-size: calc(var(--ticket-size, 10.5pt) + 2.5pt);
+  font-weight: 700;
+  letter-spacing: 0.02em;
+}
+
+.print-ticket .ticket-total {
+  font-size: calc(var(--ticket-size, 10.5pt) + 3.5pt);
+  font-weight: 700;
+}
+
+.print-ticket .sep {
+  border-top: 1px dashed #000;
+  margin: 6px 0;
+}
+
+.print-ticket table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.print-ticket td {
+  vertical-align: top;
+  padding: 1px 0;
+}
+
+.print-ticket .r {
+  text-align: right;
+}
+
+.print-ticket .tot {
+  font-size: calc(var(--ticket-size, 10.5pt) + 3.5pt);
+  font-weight: 700;
+}
+
+.print-ticket .small {
+  font-size: calc(var(--ticket-size, 10.5pt) - 2pt);
+}
+
+.print-ticket .legal {
+  font-size: calc(var(--ticket-size, 10.5pt) - 2.5pt);
+  color: #000;
+  margin-top: 6px;
+}
+
+.print-ticket .qr {
+  margin: 6px auto 0;
+  width: 26mm;
+  height: 26mm;
+  border: 1px solid #000;
+  display: grid;
+  place-items: center;
+  font-size: calc(var(--ticket-size, 10.5pt) - 3.5pt);
+  text-align: center;
+}
+
+/* ----------------------------- Factura A4 ----------------------------- */
+
+.print-invoice {
+  font-family: "Segoe UI", system-ui, sans-serif;
+  font-size: 10pt;
+  color: #111;
+  max-width: 190mm;
+  margin: 0 auto;
+}
+
+.print-invoice header {
+  display: flex;
+  justify-content: space-between;
+  gap: 24px;
+  border-bottom: 2px solid #2e7d32;
+  padding-bottom: 10px;
+  margin-bottom: 16px;
+}
+
+.print-invoice h1 {
+  font-size: 20pt;
+  margin: 0;
+  color: #1b5e20;
+}
+
+.print-invoice .box {
+  border: 1px solid #999;
+  padding: 10px;
+  margin-bottom: 14px;
+}
+
+.print-invoice .two {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 14px;
+}
+
+.print-invoice table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 8px;
+}
+
+.print-invoice th,
+.print-invoice td {
+  border-bottom: 1px solid #ccc;
+  padding: 6px 4px;
+  text-align: left;
+  font-size: 9.5pt;
+}
+
+.print-invoice th {
+  background: #eef4ee;
+  font-size: 8.5pt;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+}
+
+.print-invoice .r {
+  text-align: right;
+}
+
+.print-invoice .totals {
+  margin-top: 10px;
+  margin-left: auto;
+  width: 70mm;
+  font-size: 10pt;
+}
+
+.print-invoice .totals div {
+  display: flex;
+  justify-content: space-between;
+  padding: 3px 0;
+}
+
+.print-invoice .totals .grand {
+  border-top: 2px solid #111;
+  font-size: 13pt;
+  font-weight: 700;
+  padding-top: 6px;
+}
+
+/* ----------------------------- Informes ----------------------------- */
+
+.print-report {
+  font-family: "Segoe UI", system-ui, sans-serif;
+  font-size: 9.5pt;
+}
+
+.print-report h1 {
+  font-size: 18pt;
+  color: #1b5e20;
+  margin-bottom: 2px;
+}
+
+.print-report .sub {
+  color: #555;
+  font-size: 9pt;
+  margin-bottom: 14px;
+}
+
+.print-report table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 10px;
+}
+
+.print-report th,
+.print-report td {
+  border-bottom: 1px solid #d0d0d0;
+  padding: 5px 6px;
+  text-align: left;
+}
+
+.print-report th {
+  background: #f1f5f1;
+  font-size: 8pt;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+.print-report .r {
+  text-align: right;
+}
+
+.print-report tfoot td {
+  font-weight: 700;
+  border-top: 2px solid #333;
+}
+
+.print-report .meta {
+  display: flex;
+  gap: 24px;
+  font-size: 8.5pt;
+  color: #444;
+  margin-bottom: 8px;
+}
+
+/* Borrador de factura */
+.print-invoice.draft {
+  position: relative;
+}
+
+.print-invoice .draft-banner {
+  border: 2px dashed #b45309;
+  color: #92400e;
+  background: #fffbeb;
+  padding: 8px 12px;
+  margin-bottom: 12px;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-align: center;
+  text-transform: uppercase;
+}
+
+.print-invoice.draft::after {
+  content: "BORRADOR";
+  position: absolute;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 90pt;
+  font-weight: 800;
+  color: rgba(180, 83, 9, 0.08);
+  transform: rotate(-28deg);
+  pointer-events: none;
+}
+
+.print-invoice .draft-footer {
+  margin-top: 18px;
+  border-top: 1px solid #ccc;
+  padding-top: 8px;
+  font-size: 8.5pt;
+  color: #666;
+}
+

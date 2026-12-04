@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="es" data-theme="green">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="color-scheme" content="light" />
+    <title>CarniGest</title>
+    <link rel="stylesheet" href="./css/tokens.css" />
+    <link rel="stylesheet" href="./css/app.css" />
+    <link rel="stylesheet" href="./css/print.css" />
+  </head>
+  <body>
+    <div id="app">
+      <aside class="sidebar" aria-label="Navegación principal">
+        <div class="brand">
+          <div class="brand-mark" id="brand-mark"></div>
+          <div>
+            <div class="brand-name" id="brand-name"></div>
+            <div class="brand-sub" id="brand-tagline"></div>
+          </div>
+        </div>
+        <nav class="nav" id="nav"></nav>
+        <div class="sidebar-foot">
+          <span id="app-version"></span>
+          <span id="app-offline"></span>
+        </div>
+      </aside>
+
+      <header class="topbar">
+        <div class="topbar-business" id="business-name"></div>
+        <div class="topbar-title" id="topbar-title"></div>
+        <div class="topbar-spacer"></div>
+        <button class="cash-chip" id="cash-chip" type="button"></button>
+        <div class="topbar-meta" id="topbar-clock"></div>
+        <button class="btn btn-ghost btn-icon" id="btn-switch" type="button"></button>
+        <div class="user-box">
+          <div class="avatar" id="user-avatar" aria-hidden="true"></div>
+          <div>
+            <div class="user-name" id="user-name"></div>
+            <div class="user-role" id="user-role"></div>
+          </div>
+          <button class="btn btn-ghost btn-icon" id="btn-logout" type="button"></button>
+        </div>
+      </header>
+
+      <main id="screen" tabindex="-1"></main>
+    </div>
+
+    <div class="toasts" id="toasts" aria-live="polite" aria-atomic="false"></div>
+    <div id="modal-root"></div>
+    <div id="print-root"></div>
+
+    <script type="module" src="./js/main.js"></script>
+  </body>
+</html>

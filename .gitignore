@@ -1,0 +1,30 @@
+# Rust / Tauri
+src-tauri/target/
+**/target/
+Cargo.lock.bak
+
+# Datos locales y copias
+*.db
+*.db-wal
+*.db-shm
+datos-carnigest/
+backups/
+
+# Registros
+*.log
+
+# Sistema
+Thumbs.db
+desktop.ini
+.DS_Store
+
+# Utilidades
+tools/_es.mjs
+
+# Tauri generated schemas
+src-tauri/gen/schemas/
+
+# Accesos directos y editores
+*.lnk
+.vscode/
+.idea/
