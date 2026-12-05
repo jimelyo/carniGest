@@ -5,7 +5,7 @@ alimentación (España). Construida con **Rust + Tauri v2**, **SQLite (modo WAL)
 **HTML/CSS/JavaScript vainilla** (sin frameworks ni bundlers). Solo se conecta a la AEAT
 cuando se usa el envío Veri*Factu con un certificado configurado.
 
-> Versión 1.0.0 · Interfaz en español de España (`es-ES`) · Moneda EUR
+> Versión 1.1.0 · Interfaz en español de España (`es-ES`) · Moneda EUR
 
 ![Panel de inicio de CarniGest](docs/capturas/dashboard.png)
 
@@ -35,13 +35,23 @@ cuando se usa el envío Veri*Factu con un certificado configurado.
 
 ## 2. Instalación en Windows
 
-1. Ejecuta `dist/CarniGest_1.0.0_x64-setup.exe` (instalador NSIS).
+1. Ejecuta `dist/CarniGest_1.1.0_x64-setup.exe` (instalador NSIS).
 2. Abre CarniGest desde el menú Inicio.
 3. Sigue el asistente de primer arranque (datos del negocio, IVA, administrador, color y
    datos de ejemplo opcionales).
 
-También se incluye una versión portable: `dist/CarniGest_1.0.0-portable.exe` (junto con
+También se incluye una versión portable: `dist/CarniGest_1.1.0-portable.exe` (junto con
 `WebView2Loader.dll`, que debe permanecer en la misma carpeta).
+
+### Actualizaciones automáticas
+
+CarniGest comprueba al iniciar (usuario ADMIN) si hay una versión nueva en
+[GitHub Releases](https://github.com/jimelyo/carniGest/releases). También se puede
+buscar manualmente en **Ajustes → Copias → Actualizaciones**.
+
+Si hay una versión nueva, muestra las novedades y permite descargarla e instalarla.
+Las actualizaciones van firmadas con la clave del proyecto (`tauri-plugin-updater`), no
+con un certificado Authenticode de Windows; SmartScreen puede pedir confirmación.
 
 ### Primer acceso
 
@@ -348,6 +358,7 @@ La matriz detallada requisito → implementación → prueba está en
 ---
 
 © 2026 CarniGest · Uso local · Sin telemetría
+
 
 
 

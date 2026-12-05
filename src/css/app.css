@@ -2123,3 +2123,42 @@ dialog.modal::backdrop {
   grid-template-columns: repeat(2, minmax(0, 1fr));
   gap: 6px 16px;
 }
+
+.update-versions {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex-wrap: wrap;
+  font-size: 13px;
+}
+
+.update-notes {
+  white-space: pre-line;
+  line-height: 1.55;
+  max-height: 220px;
+  overflow: auto;
+  padding: 10px 12px;
+  border: 1px solid var(--border);
+  border-radius: var(--r-sm);
+  background: var(--surface-2);
+}
+
+.update-progress {
+  height: 8px;
+  overflow: hidden;
+  border-radius: 999px;
+  background: var(--surface-3);
+}
+
+.update-progress-bar {
+  width: 40%;
+  height: 100%;
+  border-radius: inherit;
+  background: var(--primary);
+  animation: update-progress 1.2s ease-in-out infinite alternate;
+}
+
+@keyframes update-progress {
+  from { transform: translateX(-20%); }
+  to { transform: translateX(170%); }
+}

@@ -7,6 +7,7 @@ import { initClock } from "./clock.js";
 import { toast, errorToast, openModal, field, h, textInput } from "./ui.js";
 import * as login from "./screens/login.js";
 import * as setup from "./screens/setup.js";
+import { checkForUpdates } from "./updater.js";
 
 const screen = document.getElementById("screen");
 
@@ -103,6 +104,7 @@ async function startAuthenticated() {
   } else {
     await renderRoute();
   }
+  setTimeout(() => checkForUpdates({ silent: true }), 2500);
 }
 
 async function doLogout() {

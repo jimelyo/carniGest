@@ -1,0 +1,15 @@
+{
+  "version": "1.1.0",
+  "notes": "Actualizaciones automáticas desde GitHub, comprobación manual en Ajustes, mejoras de seguridad y correcciones.",
+  "pub_date": "2026-12-05T16:35:45Z",
+  "platforms": {
+    "windows-x86_64": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUakJITEVpejB3WlZYS1d0SzNYdVRKVlk5R2ZDM3ZHQlRkc2dEVGxua1F4SnF1b3FqdlBNd0pXWm9wWUg0cTVPckxoaGY1eUJYdy94cHNzVTdBMVhrYjFxZ0lseHRjMXdRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NDg4NTE2CWZpbGU6Q2FybmlHZXN0XzEuMS4wX3g2NC1zZXR1cC5leGUJdmVyc2lvbjoxLjEuMApDQjdpL0pyeFJUc3M0d3FuWm9HYzRIWTI3SVJ4cU5KQ20zdVVkdWkyaUp1MDdRL0hCajJhTVkxNTUvM3ZjZWJsN1VxeTR0MHN1OGVMR3YyY0lSbWpBUT09Cg==",
+      "url": "https://github.com/jimelyo/carniGest/releases/download/v1.1.0/CarniGest_1.1.0_x64-setup.exe"
+    },
+    "windows-x86_64-nsis": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUakJITEVpejB3WlZYS1d0SzNYdVRKVlk5R2ZDM3ZHQlRkc2dEVGxua1F4SnF1b3FqdlBNd0pXWm9wWUg0cTVPckxoaGY1eUJYdy94cHNzVTdBMVhrYjFxZ0lseHRjMXdRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NDg4NTE2CWZpbGU6Q2FybmlHZXN0XzEuMS4wX3g2NC1zZXR1cC5leGUJdmVyc2lvbjoxLjEuMApDQjdpL0pyeFJUc3M0d3FuWm9HYzRIWTI3SVJ4cU5KQ20zdVVkdWkyaUp1MDdRL0hCajJhTVkxNTUvM3ZjZWJsN1VxeTR0MHN1OGVMR3YyY0lSbWpBUT09Cg==",
+      "url": "https://github.com/jimelyo/carniGest/releases/download/v1.1.0/CarniGest_1.1.0_x64-setup.exe"
+    }
+  }
+}

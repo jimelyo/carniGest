@@ -21,6 +21,9 @@ desktop.ini
 # Utilidades
 tools/_es.mjs
 
+# Clave privada de firma de actualizaciones (nunca subir)
+.updater/
+
 # Tauri generated schemas
 src-tauri/gen/schemas/
 

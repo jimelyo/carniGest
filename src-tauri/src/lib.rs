@@ -74,6 +74,7 @@ pub fn run() {
             }
         }))
         .plugin(tauri_plugin_dialog::init())
+        .plugin(tauri_plugin_updater::Builder::new().build())
         .setup(|app| {
             let state = AppState::new(app.handle())?;
             app.manage(state);
@@ -90,6 +91,8 @@ pub fn run() {
             commands::system::app_info,
             commands::system::switch_user_by_pin,
             commands::system::get_settings,
+            commands::updater::check_update,
+            commands::updater::install_update,
             commands::system::update_settings,
             commands::system::list_users,
             commands::system::create_user,

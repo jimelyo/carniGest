@@ -1,7 +1,7 @@
 {
   "$schema": "https://schema.tauri.app/config/2",
   "productName": "CarniGest",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "identifier": "es.carnigest.desktop",
   "build": {
     "frontendDist": "../src"
@@ -31,6 +31,7 @@
   "bundle": {
     "active": true,
     "targets": ["nsis", "msi"],
+    "createUpdaterArtifacts": true,
     "icon": [
       "icons/32x32.png",
       "icons/128x128.png",
@@ -48,6 +49,14 @@
         "installMode": "currentUser",
         "languages": ["Spanish"]
       }
+    }
+  },
+  "plugins": {
+    "updater": {
+      "pubkey": "dW50cnVzdGVkIGNvbW1lbnQ6IG1pbmlzaWduIHB1YmxpYyBrZXk6IDY1MzAzRDhCQzQ3MjA0RTMKUldUakJITEVpejB3WlQxSEx1a3VQazVUZjAyUWptZFF0Z2xhMGdKZU1ucTNJMjZXL3BQSGs3RDkK",
+      "endpoints": [
+        "https://github.com/jimelyo/carniGest/releases/latest/download/latest.json"
+      ]
     }
   }
 }

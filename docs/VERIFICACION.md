@@ -1,4 +1,4 @@
-﻿# CarniGest — Verificación frente al SRS v2.0
+# CarniGest — Verificación frente al SRS v2.0
 
 Documento de trazabilidad entre los requisitos del SRS (`CarniGest_01_Requisitos.md`) y la
 implementación entregada. Se indican los requisitos **imprescindibles (M)**, las pruebas y la
@@ -30,6 +30,7 @@ evidencia disponible.
 | RF-CFG-09 | `expiry_alert_days` | Alertas de caducidad en panel y stock. |
 | RF-CFG-10 | `data-theme` + Ajustes → Apariencia | Temas verde/azul/rojo. |
 | RF-CFG-11 | `maintenance.rs`, Ajustes → Copias | Restablece datos de negocio conservando usuarios (incluidos bloqueados) y configuración; confirmación `REINICIAR`. |
+| RF-UPD-01 | `commands/updater.rs`, `updater.js`, `tauri-plugin-updater` | Comprueba GitHub Releases al iniciar (ADMIN) y desde Ajustes → Copias; descarga e instala actualizaciones firmadas. |
 | RF-CAT-01/02 | `services/catalog.rs`, `screens/products.js` | CRUD completo de productos y categorías (alta, edición y borrado); no se borra una categoría con productos. |
 | RF-CAT-03 | `set_product_active` | Nunca se borran productos; se desactivan. |
 | RF-CAT-04 | `db::normalize_text` | Búsqueda sin mayúsculas ni tildes; prueba unitaria. |
@@ -127,6 +128,8 @@ Resultado: **32 pruebas superadas**. Cubren:
   productos asignados.
 - Restablecimiento: conserva usuarios (incluidos los bloqueados) y configuración, y deja
   productos, ventas, compras, clientes y auditoría operativa a cero.
+- Actualizaciones: comprobación contra `releases/latest/download/latest.json`, firma
+  minisign del instalador y aviso con notas de la versión.
 - Numeración de facturas: formatos secuencial, por año, por mes y por fecha, y reinicio del
   contador por periodo sin colisionar con `UNIQUE(series, number)`.
 - Huella Veri*Factu con el vector oficial de la AEAT, QR, alta F2, factura F1, abono R5 y

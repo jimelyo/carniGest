@@ -920,6 +920,22 @@ export default {
     saveBusiness: "Guardar datos",
   },
 
+  updates: {
+    title: "Actualización disponible",
+    available: "Hay una versión nueva disponible: v{version}.",
+    current: "Versión actual",
+    noNotes: "Esta versión no incluye notas de cambios.",
+    later: "Más tarde",
+    install: "Actualizar ahora",
+    installingTitle: "Instalando actualización",
+    installing: "Descargando e instalando CarniGest v{version}…",
+    doNotClose: "No cierres la aplicación. Se reiniciará automáticamente al terminar.",
+    latest: "Ya tienes la última versión de CarniGest.",
+    manualTitle: "Actualizaciones",
+    manualHint: "Comprueba si hay una versión nueva publicada en GitHub.",
+    check: "Buscar actualizaciones",
+  },
+
   users: {
     title: "Usuarios",
     subtitle: "Cuentas y permisos del equipo",

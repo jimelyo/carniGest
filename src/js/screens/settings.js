@@ -4,6 +4,7 @@ import { fmtMoney, fmtPercent } from "../format.js";
 import { icon } from "../icons.js";
 import { navigate } from "../router.js";
 import { store } from "../store.js";
+import { checkForUpdates } from "../updater.js";
 import {
   errorToast,
   field,
@@ -627,6 +628,33 @@ export async function render(root) {
       ),
     );
     host.appendChild(card);
+
+    const updateCard = h(
+      "div",
+      { class: "card" },
+      h("div", { class: "card-head" }, h("h2", { text: t("updates.manualTitle") })),
+      h(
+        "div",
+        { class: "card-body stack" },
+        h("p", { class: "muted", text: `${t("updates.current")}: v${store.info?.version || "1.1.0"}` }),
+        h("p", { class: "muted", text: t("updates.manualHint") }),
+        h(
+          "div",
+          {},
+          h(
+            "button",
+            {
+              class: "btn btn-primary",
+              type: "button",
+              onclick: () => checkForUpdates({ silent: false }),
+            },
+            icon("download", 15),
+            t("updates.check"),
+          ),
+        ),
+      ),
+    );
+    host.appendChild(updateCard);
 
     const danger = h(
       "div",

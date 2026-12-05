@@ -65,6 +65,8 @@ export const api = {
 
   settings: () => call("get_settings"),
   saveSettings: (patch) => call("update_settings", { patch }),
+  checkUpdate: () => call("check_update"),
+  installUpdate: () => call("install_update"),
 
   users: () => call("list_users"),
   createUser: (input) => call("create_user", { input }),

@@ -1,6 +1,6 @@
 [package]
 name = "carnigest"
-version = "1.0.0"
+version = "1.1.0"
 description = "CarniGest — Gestión de carnicerías y tiendas de alimentación (España)"
 authors = ["CarniGest"]
 edition = "2021"
@@ -17,6 +17,7 @@ tauri-build = { version = "2", features = [] }
 tauri = { version = "2", features = [] }
 tauri-plugin-single-instance = "2"
 tauri-plugin-dialog = "2"
+tauri-plugin-updater = "2"
 serde = { version = "1", features = ["derive"] }
 serde_json = "1"
 rusqlite = { version = "0.32", features = ["bundled"] }
