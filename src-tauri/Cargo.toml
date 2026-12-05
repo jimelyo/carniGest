@@ -1,6 +1,6 @@
 [package]
 name = "carnigest"
-version = "1.1.0"
+version = "1.1.1"
 description = "CarniGest — Gestión de carnicerías y tiendas de alimentación (España)"
 authors = ["CarniGest"]
 edition = "2021"
@@ -41,3 +41,4 @@ lto = true
 opt-level = "s"
 panic = "abort"
 strip = true
+

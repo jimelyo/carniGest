@@ -1,11 +1,11 @@
-﻿# CarniGest — Gestión de carnicerías y tiendas de alimentación
+# CarniGest — Gestión de carnicerías y tiendas de alimentación
 
 Aplicación de escritorio **local y offline** para carnicerías, charcuterías y tiendas de
 alimentación (España). Construida con **Rust + Tauri v2**, **SQLite (modo WAL)** y
 **HTML/CSS/JavaScript vainilla** (sin frameworks ni bundlers). Solo se conecta a la AEAT
 cuando se usa el envío Veri*Factu con un certificado configurado.
 
-> Versión 1.1.0 · Interfaz en español de España (`es-ES`) · Moneda EUR
+> Versión 1.1.1 · Interfaz en español de España (`es-ES`) · Moneda EUR
 
 ![Panel de inicio de CarniGest](docs/capturas/dashboard.png)
 
@@ -35,12 +35,12 @@ cuando se usa el envío Veri*Factu con un certificado configurado.
 
 ## 2. Instalación en Windows
 
-1. Ejecuta `dist/CarniGest_1.1.0_x64-setup.exe` (instalador NSIS).
+1. Ejecuta `dist/CarniGest_1.1.1_x64-setup.exe` (instalador NSIS).
 2. Abre CarniGest desde el menú Inicio.
 3. Sigue el asistente de primer arranque (datos del negocio, IVA, administrador, color y
    datos de ejemplo opcionales).
 
-También se incluye una versión portable: `dist/CarniGest_1.1.0-portable.exe` (junto con
+También se incluye una versión portable: `dist/CarniGest_1.1.1-portable.exe` (junto con
 `WebView2Loader.dll`, que debe permanecer en la misma carpeta).
 
 ### Actualizaciones automáticas
@@ -358,6 +358,7 @@ La matriz detallada requisito → implementación → prueba está en
 ---
 
 © 2026 CarniGest · Uso local · Sin telemetría
+
 
 
 
